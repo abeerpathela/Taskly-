@@ -2,6 +2,13 @@
 # Taskly - Project & Task Management
 
 A full-stack MERN application for managing projects and tasks.
+<img width="1886" height="900" alt="image" src="https://github.com/user-attachments/assets/3e4ce21b-4285-4816-a280-cfb224ca032a" />
+<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/217d1b19-145e-453f-855a-83132dc9d444" />
+<img width="1917" height="907" alt="image" src="https://github.com/user-attachments/assets/828a2c39-1f74-43e4-912f-3638974ed6f0" />
+<img width="1916" height="911" alt="image" src="https://github.com/user-attachments/assets/136a8cf0-830c-45cf-81a7-7f53db7666f0" />
+
+
+
 
 ## Features
 
