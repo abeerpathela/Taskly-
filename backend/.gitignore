@@ -1,0 +1,195 @@
+# ==========================
+# Environment Variables
+# ==========================
+.env
+.env.*
+!.env.example
+
+# ==========================
+# Node.js
+# ==========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ==========================
+# Build Output
+# ==========================
+dist/
+build/
+out/
+coverage/
+.cache/
+.temp/
+.tmp/
+
+# ==========================
+# Vite
+# ==========================
+.vite/
+
+# ==========================
+# React
+# ==========================
+.eslintcache
+
+# ==========================
+# TypeScript
+# ==========================
+*.tsbuildinfo
+
+# ==========================
+# Logs
+# ==========================
+logs/
+*.log
+
+# ==========================
+# OS Files
+# ==========================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================
+# IDEs
+# ==========================
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ==========================
+# Runtime Files
+# ==========================
+*.pid
+*.seed
+*.pid.lock
+
+# ==========================
+# Database
+# ==========================
+*.sqlite
+*.sqlite3
+*.db
+
+# ==========================
+# Prisma
+# ==========================
+prisma/dev.db
+prisma/dev.db-journal
+
+# ==========================
+# Firebase
+# ==========================
+.firebase/
+
+# ==========================
+# Docker
+# ==========================
+docker-compose.override.yml
+
+# ==========================
+# Secrets
+# ==========================
+*.pem
+*.key
+*.crt
+*.p12
+
+# ==========================
+# Archives
+# ==========================
+*.zip
+*.tar
+*.gz
+*.rar
+*.7z
+
+# ==========================
+# Temporary Files
+# ==========================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+
+# ==========================
+# Testing
+# ==========================
+.nyc_output/
+coverage/
+
+# ==========================
+# Next.js
+# ==========================
+.next/
+
+# ==========================
+# Nuxt
+# ==========================
+.nuxt/
+
+# ==========================
+# Svelte
+# ==========================
+.svelte-kit/
+
+# ==========================
+# Flutter
+# ==========================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub/
+build/
+ios/Flutter/Flutter.podspec
+ios/Flutter/ephemeral/
+android/.gradle/
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# ==========================
+# Android
+# ==========================
+*.apk
+*.aab
+.gradle/
+local.properties
+
+# ==========================
+# iOS
+# ==========================
+Pods/
+DerivedData/
+
+# ==========================
+# Python
+# ==========================
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.envrc
+
+# ==========================
+# Miscellaneous
+# ==========================
+*.orig
+*.rej
